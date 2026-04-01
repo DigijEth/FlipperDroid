@@ -1,0 +1,21 @@
+# FlipperDroid Stealth Map
+# Format: stock_path|custom_filename|target_process|spoof_type
+#
+# spoof_type:
+#   process  = bind mount into specific process namespace only
+#   global   = bind mount in init namespace (all processes see it)
+#   hidden   = mount empty file over path in target process (hide it)
+#
+# Drop custom binaries in /data/adb/modules/flipperdroid/stealth/
+# Uncomment lines below and run: fd-stealth apply
+#
+# Examples:
+#
+# Hide our ttyACM device from Play Services (so it can't enumerate USB devices)
+# /dev/ttyACM0|empty|com.google.android.gms|hidden
+#
+# Hide our ttyACM device from any security scanner
+# /dev/ttyACM0|empty|com.google.android.gms.unstable|hidden
+#
+# If you need to spoof a system binary into a specific process:
+# /system/bin/some_stock_tool|our_custom_tool|target_daemon|process

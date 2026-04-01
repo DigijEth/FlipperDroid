@@ -1,0 +1,19 @@
+App(
+    appid="flipperdroid_bridge",
+    name="FlipperDroid",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="flipperdroid_app",
+    requires=[
+        "gui",
+        "notification",
+        "storage",
+    ],
+    stack_size=8 * 1024,
+    order=10,
+    fap_icon="assets/flipperdroid_10px.png",
+    fap_category="USB",
+    fap_icon_assets="assets",
+    fap_description="FlipperDroid Bridge — Fuse Flipper Zero with Android over USB. GPIO, SubGHz, IR, NFC, RFID, file transfer, CPU offload.",
+    fap_author="snake",
+    fap_version="0.1.0",
+)

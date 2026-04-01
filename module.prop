@@ -1,0 +1,6 @@
+id=flipperdroid
+name=FlipperDroid
+version=v0.1.0-poc
+versionCode=1
+author=snake
+description=Flipper Zero + Android fusion — shared computing bridge over USB/BT. Exposes Flipper GPIO, SubGHz, RFID, NFC, IR as Android resources and shares phone CPU back to Flipper. Pentesting powerhouse.
